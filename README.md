@@ -1,6 +1,6 @@
 # RomeoSEO SEO, AEO, LLM SEO and GEO skills
 
-51 free skills for AI agents. Each one is a Markdown file that teaches your agent to do one search job properly: audit a site, find keywords worth chasing, write a brief, check a draft, fix schema, get cited and recommended in ChatGPT, Google AI Overviews and Perplexity (AEO, LLM SEO, GEO), and do parasite SEO on LinkedIn, YouTube and Reddit without getting banned.
+52 free skills for AI agents. Each one is a Markdown file that teaches your agent to do one search job properly: audit a site, find keywords worth chasing, write a brief, check a draft, fix schema, get cited and recommended in ChatGPT, Google AI Overviews and Perplexity (AEO, LLM SEO, GEO), and do parasite SEO on LinkedIn, YouTube and Reddit without getting banned.
 
 Have a [DataForSEO](https://dataforseo.com) account? The AEO skills include the exact API calls, typical costs and a spending cap, and `dataforseo-ai-tracker` runs AI visibility tracking at scale. Every skill still works without it.
 
@@ -90,6 +90,7 @@ Audits that find what's broken and say what to change.
 | --- | --- |
 | [`technical-seo-audit`](skills/technical-seo-audit/SKILL.md) | Check whether search engines can reach, render, and index your pages, pick the right URLs, and load them fast. |
 | [`on-page-seo-review`](skills/on-page-seo-review/SKILL.md) | Review one page against the query it should rank for: title, headings, answer, gaps, links, media, and snippet. |
+| [`landing-page-seo-audit`](skills/landing-page-seo-audit/SKILL.md) | Score one landing page section by section for its two readers: the buyer, and Google plus AI answer engines. |
 | [`seo-performance-audit`](skills/seo-performance-audit/SKILL.md) | Work out what rose, dropped, or stalled in organic search, then turn meaningful changes into a short list of actions. |
 | [`keyword-cannibalization-check`](skills/keyword-cannibalization-check/SKILL.md) | Find pages that compete with each other for the same search and decide whether to merge, differentiate, or leave them. |
 | [`internal-linking-plan`](skills/internal-linking-plan/SKILL.md) | Find orphan and buried pages, weak anchors, and broken internal links, then get the exact links to add. |
